@@ -1,0 +1,41 @@
+MTR - Multi Trace Route
+Privacy policy
+Last updated: 22 December 2026
+
+Developer: an independent publisher using a personal Google Play account
+
+WHAT THE APP DOES
+
+MTR - Multi Trace Route performs network diagnostics that you initiate. It sends ICMP, UDP or TCP attempts toward the hostname or IP address you choose, records replies, and explains the measurements on your device.
+
+DATA HANDLING
+
+The app does not operate an account system, collect advertising identifiers, include analytics or advertising-network SDKs, or automatically upload diagnostic reports to the developer. Measurement and interpretation take place on your device.
+
+An active test uses the target you enter, the selected network, responding IP addresses, response times and protocol outcomes. If you choose to save a report in the app, that report is stored locally. Saved reports can contain the target, hop addresses, optional hostnames, timestamps, network type and diagnostic results.
+
+NETWORK COMMUNICATIONS
+
+Diagnostic packets travel over your selected network to the target and intermediate equipment. The network operator and responding systems may see your source address and protocol information as part of ordinary network operation. A hostname requires DNS resolution. Optional reverse-DNS lookups send queries for responding hop addresses through available device/network resolution.
+
+ICMP, UDP probes and a TCP connection attempt are not themselves encrypted application communications. The app does not send your saved report to a diagnostic backend.
+
+COPYING, SHARING AND SAVING FILES
+
+You choose when to copy, share or export a report. Copy places the selected text on the Android clipboard. Share sends the selected report to the application you choose. Saving a .txt file writes to the document provider/location you choose, which may include cloud storage. The selected application or storage provider then applies its own privacy practices. Sharing may create temporary files in the app's private cache.
+
+RETENTION AND DELETION
+
+The current session is held in memory while the process retains it. Saved history remains until you delete it in the app, clear the app's data or uninstall the app. Temporary export files may remain in the private cache until cleaned by the app or Android. Application history is excluded from the app's Android backup and device-transfer rules.
+
+Deleting saved history does not remove a report that you previously exported, pasted or sent to another application. Manage those copies through their respective locations.
+
+PERMISSIONS AND BACKGROUND OPERATION
+
+Internet/network-state access enables the diagnostic you request. Measurements run only while the app activity is active, pause when you leave it and resume when you return, provided the process has not been terminated. You can stop them in the app. An optional keep-screen-on setting prevents automatic screen sleep during a test. No foreground service, notification permission or wake lock is used by the app. The app does not start scheduled tests or monitor other applications.
+
+CONTACT AND CHANGES
+
+Contact the publisher using the developer contact details supplied with the app's distribution or shown on its Google Play listing. For a prerelease obtained directly, contact the person who supplied the build.
+
+If the application's data handling changes, this policy will be updated with a new date. Android, Google Play, your network operator and applications you choose for sharing may process data independently under their own policies.

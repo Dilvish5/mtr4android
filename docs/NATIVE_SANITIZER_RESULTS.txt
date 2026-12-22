@@ -1,0 +1,3 @@
+SKIP ICMP4 host policy: socket: Permission denied
+SKIP ICMP6 host policy: socket: Permission denied
+PASS 69 native checks (loopback only; no root/raw sockets)

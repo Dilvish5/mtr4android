@@ -1,0 +1,20 @@
+filename	upstream_url	sha256
+Apache-2.0.txt	https://www.apache.org/licenses/LICENSE-2.0.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+AndroidX-LICENSE.txt	https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt?format=TEXT (base64 decoded)	809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0
+Kotlin-LICENSE.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/LICENSE.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Kotlin-COPYRIGHT.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/COPYRIGHT.txt	8f1a1700adb5490604c6094fb137bf73f6c28d3ee554b58f3ff8ef975a79672d
+Kotlin-THIRD-PARTY-README.md	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/README.md	840537e4de746f51866d71b2b0aa264d8c061e4654b4c7e217cea7f4e80be1cb
+Kotlin-ThreeTen-BSD.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/threetenbp_license.txt	d1bc53b493a3ab387b42717ed5c4b1976a5048996f81154278100bff86d39331
+Kotlin-Boost-1.0.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/boost_LICENSE.txt	8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b
+Kotlin-GWT-Apache.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/gwt_license.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Kotlin-Guava-Apache.txt	https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/guava_license.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Coroutines-LICENSE.txt	https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/1.10.2/LICENSE.txt	b1febe6399dffb10d19d35e7663ab16300c93cb0476a94115df1cc0097a8ffd8
+LLVM-libcxx-LICENSE.txt	https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.7/libcxx/LICENSE.TXT	539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b
+Android-NDK-r28c-LLVM-NOTICE.txt	https://dl.google.com/android/repository/android-ndk-r28c-linux.zip (toolchains/llvm/prebuilt/linux-x86_64/NOTICE)	f96f763beb66a7ba7a667647fc64c0226ace875e590c831fdd9579ec1c1d91e1
+Gradle-LICENSE.txt	https://raw.githubusercontent.com/gradle/gradle/v8.13.0/LICENSE	9536d88ea948603d18e232a13f5958d67807cd80828036b082bff171d2cf0703
+JUnit-EPL-1.0.txt	https://raw.githubusercontent.com/junit-team/junit4/r4.13.2/LICENSE-junit.txt	9648bb2891b9813970bddb68d4be8a5e6ec8280d0180a53dfb29236b579c55bb
+Hamcrest-BSD.txt	https://raw.githubusercontent.com/hamcrest/JavaHamcrest/hamcrest-java-1.3/LICENSE.txt	1cde867cab5c8e842929da5391cef98b4017314822270e934e8e2eef3767c666
+Serialization-LICENSE.txt	https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/v1.7.3/LICENSE.txt	c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851
+JSpecify-LICENSE.txt	https://raw.githubusercontent.com/jspecify/jspecify/v1.0.0/LICENSE	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+JetBrains-Annotations-LICENSE.txt	https://raw.githubusercontent.com/JetBrains/java-annotations/23.0.0/LICENSE.txt	8c1e966c7855fb54027bcaf6ebe7a43abe4785791e8cf9148c363761d493d097
+Guava-ListenableFuture-LICENSE.txt	https://raw.githubusercontent.com/google/guava/v26.0/COPYING	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
