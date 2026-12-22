@@ -1,7 +1,7 @@
 # MTR 0.2.2 — visible activity only
 
 - Application ID: cy.ionescu.mtr
-- Version code: 4; version name: 0.2.2; target API 36; min API 29.
+- Version code: 5; version name: 0.2.2; target API 36; min API 29.
 - MIT application code; existing third-party license notices retained.
 
 ## Changed behavior
