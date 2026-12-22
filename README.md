@@ -1,6 +1,6 @@
 # MTR - Multi Trace Route
 
-**0.2.2 source candidate** — [Visibility-only measurements and verification](docs/RELEASE-0.2.2.md). Includes the 0.2.1 timing corrections and rotating probe order. Historical full Android build evidence refers to earlier versions only.
+**0.2.3** — [Wi-Fi latency fix](docs/RELEASE-0.2.3.md). Tests run [only while the app is visible](docs/RELEASE-0.2.2.md). Includes the 0.2.1 timing corrections and rotating probe order. Historical full Android build evidence refers to earlier versions only.
 
 A small Android route diagnostic app. Original application code is released under the **MIT license**. It is intended for publication from an individual developer's Google Play account.
 
@@ -53,7 +53,7 @@ sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0" \
 
 The wrapper pins Gradle 8.13 and verifies its distribution checksum. The build pins Android Gradle Plugin 8.13.2, Kotlin 2.2.21 and the Compose 2025.12.01 BOM. Dependencies come from Google Maven and Maven Central.
 
-Every push also builds the project in GitHub Actions. Open the run under **Actions** and download `MTR-0.2.2-cy.ionescu.mtr-unsigned.aab` from **Artifacts**. Sign it with your upload key before uploading it to Google Play.
+Every push also builds the project in GitHub Actions. Open the run under **Actions** and download `MTR-0.2.3-cy.ionescu.mtr-unsigned.aab` from **Artifacts**. Sign it with your upload key before uploading it to Google Play.
 
 Outputs:
 

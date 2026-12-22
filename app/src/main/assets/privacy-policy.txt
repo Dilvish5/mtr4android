@@ -1,6 +1,6 @@
 MTR - Multi Trace Route
 Privacy policy
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 Developer: an independent publisher using a personal Google Play account
 
@@ -32,7 +32,7 @@ Deleting saved history does not remove a report that you previously exported, pa
 
 PERMISSIONS AND BACKGROUND OPERATION
 
-Internet/network-state access enables the diagnostic you request. Measurements run only while the app activity is active, pause when you leave it and resume when you return, provided the process has not been terminated. You can stop them in the app. An optional keep-screen-on setting prevents automatic screen sleep during a test. No foreground service, notification permission or wake lock is used by the app. The app does not start scheduled tests or monitor other applications.
+Internet/network-state access enables the diagnostic you request. Measurements run only while the app activity is active, pause when you leave it and resume when you return, provided the process has not been terminated. You can stop them in the app. An optional keep-screen-on setting prevents automatic screen sleep during a test. While a test is running and visible, the app asks Android to keep Wi-Fi out of power-saving mode so that response times are not inflated; this uses the Android wake-lock permission. The app uses no foreground service or notification permission and does not hold a CPU wake lock. The app does not start scheduled tests or monitor other applications.
 
 CONTACT AND CHANGES
 

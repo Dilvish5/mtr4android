@@ -50,7 +50,7 @@ Sources: [Target API](https://developer.android.com/google/play/requirements/tar
 
 ## 4. Foreground service declaration
 
-Starting with 0.2.2, the diagnostic runs in the app process only while its activity is resumed. There is no Android service, foreground-service type, foreground-service permission, notification request or explicit wake lock. A paused trace restarts its pending rounds when the user returns, without counting cancelled rounds as timeouts. The optional keep-screen-on window flag needs no permission.
+Starting with 0.2.2, the diagnostic runs in the app process only while its activity is resumed. There is no Android service, foreground-service type, foreground-service permission, notification request or CPU wake lock. Since 0.2.3 a visible trace holds a low-latency WifiLock, which needs the normal `WAKE_LOCK` permission. A paused trace restarts its pending rounds when the user returns, without counting cancelled rounds as timeouts. The optional keep-screen-on window flag needs no permission.
 
 Confirm this in the final merged manifest and uploaded app bundle. When all active versions/tracks contain no foreground-service permissions, answer the applicable Play Console declaration accordingly. Older active releases (including 0.2.1) may still trigger a declaration.
 

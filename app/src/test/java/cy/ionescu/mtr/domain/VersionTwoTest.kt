@@ -61,6 +61,6 @@ class VersionTwoTest {
         assertTrue(Analyzer.analyze(s).title.contains("TCP replied"))
         val report = TextReport.render(s)
         assertTrue(report.contains("Open 0, refused 1"))
-        assertTrue(report.contains("0.2.2"))
+        assertTrue(report.contains("0.2.3"))
     }
 }

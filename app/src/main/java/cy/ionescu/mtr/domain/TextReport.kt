@@ -11,7 +11,7 @@ object TextReport {
     fun render(
         snapshot: TraceSnapshot,
         diagnosis: Diagnosis = Analyzer.analyze(snapshot),
-        appVersion: String = "0.2.2",
+        appVersion: String = "0.2.3",
     ): String = buildString {
         appendLine("MTR - Multi Trace Route")
         appendLine("Report format: 1 | App version: ${line(appVersion)}")

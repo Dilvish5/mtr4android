@@ -54,10 +54,11 @@ object TraceController {
     private var sessionGeneration = 0L
     private var pauseCount = 0
     private lateinit var connectivity: ConnectivityManager
+    private var wifiLock: WifiLatencyLock? = null
 
     fun onResumed(owner: Any) {
         resumedOwner = owner
-        if (job != null) elapsed.resume()
+        if (job != null) { elapsed.resume(); wifiLock?.acquire() }
         gate.show()
     }
 
@@ -65,6 +66,7 @@ object TraceController {
         if (resumedOwner !== owner) return
         resumedOwner = null
         elapsed.pause()
+        wifiLock?.release()
         if (job != null && TraceStore.snapshot.value.phase.isActive) pauseCount++
         gate.hide(::cancelNative)
         val state = TraceStore.snapshot.value
@@ -90,6 +92,7 @@ object TraceController {
         interruption = null; interruptedByNetwork = false; sessionGeneration++
         pauseCount = 0
         elapsed.reset(); elapsed.resume()
+        wifiLock = WifiLatencyLock(context).also { it.acquire() }
         job = scope.launch(start = CoroutineStart.LAZY) { runSession(config) }
         job?.start()
     }
@@ -328,6 +331,7 @@ object TraceController {
             withContext(NonCancellable) {
                 callback?.let { runCatching { connectivity.unregisterNetworkCallback(it) } }; callback = null
                 elapsed.pause()
+                wifiLock?.release(); wifiLock = null
                 job = null
             }
         }

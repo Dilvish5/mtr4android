@@ -27,6 +27,6 @@ if [[ "$count" -eq 0 ]]; then
     echo "No merged release manifests found; verify build output before uploading." >&2
     exit 1
 fi
-out=MTR-0.2.2-cy.ionescu.mtr-unsigned.aab
+out=MTR-0.2.3-cy.ionescu.mtr-unsigned.aab
 cp "$bundle" "$out"
 printf 'Unsigned bundle: %s/%s\n' "$PWD" "$out"
